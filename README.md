@@ -9,7 +9,7 @@ LabFlow is a public learning lab for Platform Engineering and SRE practice. It r
 
 ## Status
 
-Planning is complete; implementation starts on 2026-11-20. This table is the source of truth for what exists.
+Planning is complete; implementation started on 2026-11-20. This table is the source of truth for what exists.
 
 | Capability | Status |
 | --- | --- |

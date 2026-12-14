@@ -1,6 +1,6 @@
 # Plan
 
-Day 0 (2026-11-18 and 2026-11-19) covered the plan, the decisions, both repositories and the contribution workflow. Fifteen days of about six hours start on 2026-11-20, with up to four buffer days, since quality comes before the schedule; days are numbered rather than dated. The README status table records what is actually done.
+Day 0 (2026-11-18 and 2026-11-19) covered the plan, the decisions, both repositories and the contribution workflow. Fifteen days started on 2026-11-20, with up to four buffer days, since quality comes before the schedule; days are numbered rather than dated. A day is a stage of the plan, estimated at one working day of about six hours; Day 1 is taking about ten working days. Work paused after 2026-11-25 and resumed on 2026-12-14. The README status table records what is actually done.
 
 ## Goal
 
@@ -70,6 +70,7 @@ Dex/OIDC login, Istio ambient mTLS (NetworkPolicies stay), Loki and Tempo, Click
 ## Risks
 
 - Nested KVM inside Lima on macOS 27 is untested here. Day 3 starts with a two-hour spike; the fallback is Multipass without a VIP (DNS-based load balancer failover, NodePort instead of MetalLB).
+- No platform day has been measured, so the estimates for Days 2 to 15 are untested.
 - Days 11 to 14 are heavy. The agent drafts the CloudFormation templates and rebuild automation before they are needed, and the learner reviews them at the start of each session; the sessions deploy, observe and delete.
 - The hybrid automated join is the most complex piece. Its fallback is burst nodes joined by Ansible without the Auto Scaling Group.
 - The AWS account must exist by Day 7. EKS Auto Mode's built-in general-purpose NodePool is amd64-only, so ARM workloads need a custom NodePool.
