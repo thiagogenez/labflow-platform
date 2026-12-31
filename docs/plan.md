@@ -1,6 +1,6 @@
 # Plan
 
-Day 0 (2026-11-18 and 2026-11-19) covered the plan, the decisions, both repositories and the contribution workflow. Fifteen days started on 2026-11-20, with up to four buffer days, since quality comes before the schedule; days are numbered rather than dated. A day is a stage of the plan, estimated at one working day of about six hours; Day 1 is taking about ten working days. Work paused after 2026-11-25 and resumed on 2026-12-14. The README status table records what is actually done.
+Day 0 (2026-11-18 and 2026-11-19) covered the plan, the decisions, both repositories and the contribution workflow. Fifteen days started on 2026-11-20, with up to four buffer days, since quality comes before the schedule; days are numbered rather than dated. A day is a stage of the plan, estimated at one working day of about six hours; Day 1 is now estimated at about twenty-two working days, far more than the buffer; nothing on the cut list has been cut. Work paused after 2026-11-25 and resumed on 2026-12-14, then paused again after 2026-12-18 and resumed on 2026-12-28. The README status tables of both repositories record what is actually done.
 
 ## Goal
 
@@ -41,7 +41,7 @@ Across both: signed images pulled from GHCR by digest; three SLOs with multi-win
 
 ## Definition of Done
 
-A day is done when its exit check was observed (not assumed), the README status table is updated, the day's failure has a runbook in `docs/runbooks/`, the interview answers are in `docs/interview/`, hooks pass, CI is green, and the learner approved the commits.
+A day is done when its exit check was observed (not assumed), the README status tables are updated, the day's failure has a runbook in `docs/runbooks/`, the interview answers are in `docs/interview/`, hooks pass, CI is green, and the learner approved the commits.
 
 ## Days
 
